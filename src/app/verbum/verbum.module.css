@@ -532,3 +532,14 @@
   flex-wrap: wrap;
   gap: 28px;
 }
+
+/* Store buttons */
+.storeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.storeRowWide {
+  justify-content: center;
+}

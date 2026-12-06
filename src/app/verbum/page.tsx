@@ -3,6 +3,7 @@ import Link from "next/link";
 import s from "./verbum.module.css";
 
 const PLAY = "https://play.google.com/store/apps/details?id=com.thejpmoregainproject.verbum";
+const APP_STORE = "https://apps.apple.com/us/app/verbum-daily-bible-verse/id6818612978";
 
 // Screenshots are pre-cropped to 1080×1990 and exported at 720px wide
 const SHOT_W = 720;
@@ -32,12 +33,18 @@ function Phone({
   );
 }
 
-function PlayButton({ wide }: { wide?: boolean }) {
+function StoreButtons({ wide }: { wide?: boolean }) {
   return (
-    <a href={PLAY} className={`${s.play} ${wide ? s.playWide : ""}`}>
-      <span className={s.playSmall}>Get it on</span>
-      <span className={s.playBig}>Google Play</span>
-    </a>
+    <div className={`${s.storeRow} ${wide ? s.storeRowWide : ""}`}>
+      <a href={APP_STORE} className={`${s.play} ${wide ? s.playWide : ""}`}>
+        <span className={s.playSmall}>Download on the</span>
+        <span className={s.playBig}>App Store</span>
+      </a>
+      <a href={PLAY} className={`${s.play} ${wide ? s.playWide : ""}`}>
+        <span className={s.playSmall}>Get it on</span>
+        <span className={s.playBig}>Google Play</span>
+      </a>
+    </div>
   );
 }
 
@@ -64,7 +71,7 @@ export default function VerbumPage() {
               <a href="#books">Books</a>
               <a href="#search">Search</a>
             </div>
-            <a href={PLAY} className={s.download}>
+            <a href="#download" className={s.download}>
               Download
             </a>
           </nav>
@@ -76,7 +83,7 @@ export default function VerbumPage() {
         <div className={s.heroShade} aria-hidden="true" />
         <div className={`${s.grid} ${s.heroGrid}`}>
           <div className={s.heroText}>
-            <div className={`${s.eyebrow} ${s.gold}`}>Daily Bible Verse · Android</div>
+            <div className={`${s.eyebrow} ${s.gold}`}>Daily Bible Verse · iPhone &amp; Android</div>
             <h1 className={s.h1}>VERBUM</h1>
             <p className={s.tagline}>Lucerna pedibus meis verbum tuum.</p>
             <p className={s.heroBody}>
@@ -84,7 +91,7 @@ export default function VerbumPage() {
               Then all 66 books and 30,000+ verses, whenever you want to go deeper.
             </p>
             <div className={s.ctaRow}>
-              <PlayButton />
+              <StoreButtons />
               <span className={s.ctaNote}>Free · No account needed</span>
             </div>
           </div>
@@ -182,7 +189,7 @@ export default function VerbumPage() {
         </div>
       </section>
 
-      <section className={s.closing}>
+      <section id="download" className={s.closing}>
         <div className={s.closingInner}>
           <div className={`${s.eyebrow} ${s.gold}`}>The Latin Vulgate</div>
           <p className={s.statement}>
@@ -190,7 +197,7 @@ export default function VerbumPage() {
             as it has echoed through the centuries.
           </p>
           <p className={s.closingSub}>No clutter, no noise. No account, no sign-up.</p>
-          <PlayButton wide />
+          <StoreButtons wide />
         </div>
       </section>
 
