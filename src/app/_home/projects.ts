@@ -136,7 +136,7 @@ export const projects: Project[] = [
     category: "Mobile Apps",
     description:
       "PCSO 2D EZ2, 3D Swertres, 4D, 6D and Lotto results, five years of history, Swerte lucky numbers and Tito's bet check.",
-    tags: ["Philippines", "Android"],
+    tags: ["Philippines", "iOS", "Android"],
     url: "/totoph",
   },
 ];

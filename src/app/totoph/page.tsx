@@ -3,8 +3,7 @@ import Link from "next/link";
 import Faq from "./Faq";
 
 const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.totoph";
-// Set this once the iPhone version is live; until then the App Store button shows "Coming soon".
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/app/lottoph-lotto-results-2d-6d/id6822622522";
 
 const SUPPORT_EMAIL = "moregainjp@gmail.com";
 const ICON = "/images/totoph-icon.png";
@@ -482,7 +481,7 @@ export default function TotoPHPage() {
           <h2 className="phHead mt-[26px] text-[clamp(40px,5.6vw,72px)] leading-none">
             Tara, check <span style={{ color: GOLD }}>today&apos;s draws</span>.
           </h2>
-          <p className="mt-4 text-[15px] text-[#FFE3E6]">Free on Android. No account needed.</p>
+          <p className="mt-4 text-[15px] text-[#FFE3E6]">Free on iPhone and Android. No account needed.</p>
           <div className="mt-[30px]">
             <StoreButtons center />
           </div>
