@@ -293,17 +293,17 @@ html[data-theme="light"] .glow{opacity:.20}
     },
     {
       slug: "sg-lottery-4d-toto",
-      name: "SG Lottery 4D TOTO",
+      name: "SG Lottery Results Checker",
       kicker: "Lottery · Singapore",
-      one: "Singapore Pools 4D & TOTO, made simple.",
+      one: "4D & TOTO results, made simple.",
       long:
-        "The latest 4D and TOTO results the moment they’re published, with full prize breakdowns and jackpot amounts. Browse thousands of past draws back to the 1990s, and roll the lucky number generator across multiple prediction strategies.",
+        "An unofficial app for the latest 4D and TOTO results in Singapore, with full prize breakdowns and jackpot amounts. Browse past draws by year, and try the number generator just for fun. Not affiliated with any lottery operator.",
       tags: ["Lottery", "Singapore", "Android"],
       cat: "Finance",
       year: "2026",
-      icon: img("/images/sg-lottery-icon.png"),
-      shots: [1, 2, 3, 4, 5, 6].map((n) => img(`/images/sg-lottery-screenshot-${n}.jpg`)),
-      play: "https://play.google.com/store/apps/details?id=com.totosg",
+      icon: img("/images/sg-lottery-results-checker/icon.png"),
+      shots: ["4d", "toto", "archive", "lab", "ming"].map((n) => img(`/images/sg-lottery-results-checker/${n}.jpg`)),
+      play: null, // coming soon,
       page: BASE + "/sg-lottery-4d-toto",
       accent: "#e0464b",
       ink: "#260a0c",
@@ -345,7 +345,7 @@ html[data-theme="light"] .glow{opacity:.20}
           <p class="long rv d2">${a.long}</p>
           <div class="chips rv d2">${a.tags.map(t=>`<span class="chip">${t}</span>`).join('')}</div>
           <div class="cta rv d3">
-            <a class="btn btn-primary" href="${a.play}" target="_blank" rel="noopener">${playIcon} Google Play</a>
+            ${a.play?`<a class="btn btn-primary" href="${a.play}" target="_blank" rel="noopener">${playIcon} Google Play</a>`:`<span class="btn btn-ghost">${playIcon} Coming soon</span>`}
             <a class="btn btn-ghost" href="${a.page}" target="_blank" rel="noopener">Full page ${arrow}</a>
           </div>
         </div>

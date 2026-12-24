@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "SG Lottery 4D TOTO - The JPMoreGain Project",
+  title: "SG Lottery Results Checker - The JPMoreGain Project",
   description:
-    "SG Lottery 4D TOTO - Singapore Pools 4D and TOTO results, archive, and a numbers lab, free on iOS and Android.",
+    "SG Lottery Results Checker - an unofficial app for 4D and TOTO results in Singapore, past draws, and a numbers lab.",
   alternates: {
     canonical: "https://thejpmoregainproject.com/sg-lottery-4d-toto",
   },

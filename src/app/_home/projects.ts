@@ -108,10 +108,10 @@ export const projects: Project[] = [
     url: "/this-is-home",
   },
   {
-    name: "SG Lottery 4D TOTO",
+    name: "SG Lottery Results Checker",
     category: "Mobile Apps",
     description:
-      "Latest Singapore Pools 4D & TOTO results, history, lucky number generator and prize breakdowns.",
+      "Unofficial app for 4D & TOTO results in Singapore, with draw history, a number generator and prize breakdowns.",
     tags: ["iOS", "Android"],
     url: "/sg-lottery-4d-toto",
   },

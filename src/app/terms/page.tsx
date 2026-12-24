@@ -124,14 +124,14 @@ export default function TermsPage() {
 
       <DocSection num={6} title="Lottery results apps">
         <p>
-          SG Lottery 4D TOTO and 4D TOTO MY Lottery Results show lottery results and related
+          SG Lottery Results Checker and 4D TOTO MY Lottery Results show lottery results and related
           information for Singapore and Malaysia.
         </p>
         <Callout title="Please note">
           <ul>
             <li>
-              We are not affiliated with, endorsed by or connected to Singapore Pools, Magnum,
-              Sports Toto, Da Ma Cai or any other lottery operator
+              We are not affiliated with, endorsed by or connected to any
+              lottery operator
             </li>
             <li>
               Results are provided for information only and may be delayed or contain errors.
