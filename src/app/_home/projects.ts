@@ -124,18 +124,18 @@ export const projects: Project[] = [
     url: "/jing",
   },
   {
-    name: "4D TOTO MY",
+    name: "MY Lottery Results Checker",
     category: "Mobile Apps",
     description:
-      "Malaysian 3D–6D and Lotto results for Magnum, Sports Toto and Da Ma Cai, plus daily lucky numbers.",
+      "Unofficial app for 3D–6D and Lotto results in Malaysia, plus daily lucky numbers.",
     tags: ["Malaysia", "iOS", "Android"],
     url: "/totomy",
   },
   {
-    name: "PH Lotto 2D-6D",
+    name: "PH Lottery Results Checker",
     category: "Mobile Apps",
     description:
-      "PCSO 2D EZ2, 3D Swertres, 4D, 6D and Lotto results, five years of history, Swerte lucky numbers and Tito's bet check.",
+      "Unofficial app for 2D EZ2, 3D Swertres, 4D, 6D and Lotto results, five years of history, Swerte lucky numbers and Tito's bet check.",
     tags: ["Philippines", "iOS", "Android"],
     url: "/totoph",
   },

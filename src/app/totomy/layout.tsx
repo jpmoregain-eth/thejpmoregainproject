@@ -16,9 +16,9 @@ const notoSansSC = Noto_Sans_SC({
   preload: false,
 });
 
-const TITLE = "4D TOTO MY Lottery Results — Malaysian 4D, Toto & Lotto results, numbers and your fortune";
+const TITLE = "MY Lottery Results Checker — unofficial 3D to 6D and Lotto results for Malaysia";
 const DESCRIPTION =
-  "4D TOTO MY Lottery Results: live results for Magnum, Sports Toto and Da Ma Cai, Sifu bet scoring and daily lucky numbers read by 财神. For entertainment only.";
+  "MY Lottery Results Checker: an unofficial app for 3D to 6D and Lotto results in Malaysia, Sifu bet scoring and daily lucky numbers read by 财神. For entertainment only.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     url: "https://thejpmoregainproject.com/totomy",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/images/totomy-icon.png", width: 512, height: 512, alt: "4D TOTO MY Lottery Results" }],
+    images: [{ url: "/images/my-lottery-icon.png", width: 512, height: 512, alt: "MY Lottery Results Checker" }],
   },
 };
 

@@ -124,8 +124,8 @@ export default function TermsPage() {
 
       <DocSection num={6} title="Lottery results apps">
         <p>
-          SG Lottery Results Checker and 4D TOTO MY Lottery Results show lottery results and related
-          information for Singapore and Malaysia.
+          SG Lottery Results Checker, MY Lottery Results Checker and PH Lottery Results Checker show lottery results and related
+          information for Singapore, Malaysia and the Philippines.
         </p>
         <Callout title="Please note">
           <ul>

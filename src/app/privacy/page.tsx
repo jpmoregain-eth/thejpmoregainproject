@@ -35,7 +35,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Our mobile apps</strong> on the App Store and Google Play, including SG
-            Lottery Results Checker (Android and iPhone versions), 4D TOTO MY Lottery Results, 2D-6D Lotto PH Lottery Results, Jing, Verbum, Ayah, Gita, This Is Home,
+            Lottery Results Checker (Android and iPhone versions), MY Lottery Results Checker, PH Lottery Results Checker, Jing, Verbum, Ayah, Gita, This Is Home,
             Fork This Dragon, Pathway of Eternity and RingCracker
           </li>
         </ul>
@@ -78,15 +78,14 @@ export default function PrivacyPage() {
         <h3>2.3 When you use our mobile apps</h3>
         <ul>
           <li>
-            <strong>No account needed for most apps.</strong> SG Lottery Results Checker, 4D TOTO MY
-            Lottery Results, 2D-6D Lotto PH Lottery Results, Jing, Verbum, Ayah, Gita, This Is Home and Pathway of Eternity work
+            <strong>No account needed for most apps.</strong> SG Lottery Results Checker, MY Lottery Results Checker, PH Lottery Results Checker, Jing, Verbum, Ayah, Gita, This Is Home and Pathway of Eternity work
             without signing up. Pathway of Eternity keeps your game progress only on your device
             (you can export it as a save code yourself); we don&apos;t receive it.
           </li>
           <li>
             <strong>Details you enter for a feature.</strong> Some features ask for personal
-            details to work — for example, 4D TOTO MY asks for your birthday, gender, favourite
-            colour and name to generate your daily lucky numbers, and 2D-6D Lotto PH asks for
+            details to work — for example, MY Lottery Results Checker asks for your birthday, gender, favourite
+            colour and name to generate your daily lucky numbers, and PH Lottery Results Checker asks for
             your birthday and lucky colour (or the dream you type in) for its Swerte numbers. These details stay on your
             device and are used only to provide that feature.
           </li>
@@ -165,7 +164,7 @@ export default function PrivacyPage() {
             <strong>Website:</strong> the Site shows in-text ads from Infolinks.
           </li>
           <li>
-            <strong>Mobile apps:</strong> free apps such as SG Lottery Results Checker, 4D TOTO MY, 2D-6D Lotto PH, Verbum,
+            <strong>Mobile apps:</strong> free apps such as SG Lottery Results Checker, MY Lottery Results Checker, PH Lottery Results Checker, Verbum,
             Fork This Dragon, Pathway of Eternity and RingCracker (from level 25) show ads served by third-party ad networks such as Google AdMob. In RingCracker, where the law requires it, you are asked for your consent when the app starts and can change your choice under Settings → Ad Privacy Options.
             Jing does not show ads.
           </li>
@@ -342,8 +341,8 @@ export default function PrivacyPage() {
         <p>
           The Services are not directed at children under 13 (RingCracker is for ages 13 and
           over), and we do not knowingly collect
-          personal information from them. Our lottery results apps (SG Lottery Results Checker, 4D
-          TOTO MY and 2D-6D Lotto PH) are intended for adults aged 18 and over only.
+          personal information from them. Our lottery results apps (SG Lottery Results Checker, MY Lottery Results Checker
+          and PH Lottery Results Checker) are intended for adults aged 18 and over only.
         </p>
         <p>
           If you are a parent or guardian and believe your child has given us personal

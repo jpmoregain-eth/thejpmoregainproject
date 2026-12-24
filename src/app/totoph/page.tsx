@@ -6,8 +6,8 @@ const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.totoph
 const APP_STORE_URL = "https://apps.apple.com/app/lottoph-lotto-results-2d-6d/id6822622522";
 
 const SUPPORT_EMAIL = "moregainjp@gmail.com";
-const ICON = "/images/totoph-icon.png";
-const APP_NAME = "2D-6D Lotto PH Lottery Results";
+const ICON = "/images/ph-lottery-icon.png";
+const APP_NAME = "PH Lottery Results Checker";
 
 const RED = "#CE1126";
 const BLUE = "#0038A8";
@@ -61,7 +61,7 @@ function PhoneHeader({ tab }: { tab: "DIGIT" | "LOTTO" }) {
       <div className="flex items-start justify-between">
         <div>
           <div className="phHead text-[19px] leading-none">PH LOTTO</div>
-          <div className="mt-1 text-[7px] tracking-[0.16em] text-white/80">2D–6D · LOTTO · PCSO RESULTS</div>
+          <div className="mt-1 text-[7px] tracking-[0.16em] text-white/80">2D–6D &amp; LOTTO RESULTS</div>
         </div>
         <div className="flex gap-1.5">
           <span className="phGlyph flex h-7 w-7 items-center justify-center text-[15px]" style={{ background: GOLD, color: RED }}>
@@ -276,9 +276,9 @@ export default function TotoPHPage() {
 
         <div className="mx-auto grid max-w-[1200px] grid-cols-[repeat(auto-fit,minmax(min(100%,440px),1fr))] items-end gap-12 px-7 pt-10">
           <div className="pb-[88px] max-[520px]:pb-2">
-            <div className="phEyebrow text-[#FFD0D6]">PCSO · EZ2 · Swertres · 4D · 6D · Lotto</div>
+            <div className="phEyebrow text-[#FFD0D6]">Unofficial · EZ2 · Swertres · 4D · 6D · Lotto</div>
             <h1 className="phHead mt-[22px] text-[clamp(48px,7vw,92px)] leading-[0.95] tracking-[-0.01em] [text-wrap:balance]">
-              Every PCSO draw. <span style={{ color: GOLD }}>Plus a little swerte.</span>
+              Every draw. <span style={{ color: GOLD }}>Plus a little swerte.</span>
             </h1>
             <p className="mt-[22px] max-w-[520px] text-[16px] leading-[1.7] text-[#FFE3E6] [text-wrap:pretty]">
               Today&apos;s 2D, 3D, 4D, 6D and Lotto results on one scorecard, five years of history, lucky numbers from
@@ -491,7 +491,7 @@ export default function TotoPHPage() {
       {/* Footer */}
       <footer className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-5 px-7 pb-12 pt-10 text-[13px] text-[#6E6E6E]">
         <div className="max-w-[560px] leading-[1.7]">
-          Entertainment only. Not affiliated with PCSO or any lottery operator. 18+ · Play responsibly.
+          Entertainment only. Unofficial app, not affiliated with or endorsed by any lottery operator or government agency. 18+ · Play responsibly.
           <br />© 2026 <Link href="/">The JPMoreGain Project</Link>
         </div>
         <div className="flex flex-wrap gap-[22px] font-semibold">

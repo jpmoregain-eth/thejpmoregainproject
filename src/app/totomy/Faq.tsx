@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 const FAQS: [string, string][] = [
-  ["Do I need an account?", "No. 4D TOTO MY Lottery Results works without any sign-up or account."],
+  ["Do I need an account?", "No. MY Lottery Results Checker works without any sign-up or account."],
   [
-    "Which operators are covered?",
-    "Magnum, Sports Toto and Da Ma Cai — 3D, 4D, 5D, 6D, Toto 4D Jackpot, Zodiac, Fireball and the Supreme, Power, Star and Life lotto games.",
+    "Which games are covered?",
+    "3D, 4D, 5D and 6D results, 4D jackpots, and Lotto 6/50, 6/55, 6/58 and 8/36.",
   ],
   [
     "Why did my lucky numbers change?",
@@ -14,8 +14,8 @@ const FAQS: [string, string][] = [
   ],
   ["Why are there ads?", "Ads keep the app free — there is nothing to buy."],
   [
-    "Can 4D TOTO MY Lottery Results predict winning numbers?",
-    "No. 4D TOTO MY Lottery Results is for entertainment only and does not sell tickets or place bets. You must be 18+ to play any lottery. Please play responsibly.",
+    "Can MY Lottery Results Checker predict winning numbers?",
+    "No. MY Lottery Results Checker is an unofficial app for entertainment only. It is not affiliated with any lottery operator and does not sell tickets or place bets. You must be 18+ to play any lottery. Please play responsibly.",
   ],
 ];
 

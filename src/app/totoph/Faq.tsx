@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 const FAQS: [string, string][] = [
-  ["Do I need an account?", "No. 2D-6D Lotto PH Lottery Results works without any sign-up or account."],
+  ["Do I need an account?", "No. PH Lottery Results Checker works without any sign-up or account."],
   [
     "Which games are covered?",
-    "PCSO 2D EZ2 and 3D Swertres (2PM, 5PM and 9PM draws), 4D and 6D Lotto, and Lotto 6/42, Mega Lotto 6/45, Super Lotto 6/49, Grand Lotto 6/55 and Ultra Lotto 6/58. Small Town Lottery (STL) is not included.",
+    "2D EZ2 and 3D Swertres (2PM, 5PM and 9PM draws), 4D and 6D Lotto, and Lotto 6/42, Mega Lotto 6/45, Super Lotto 6/49, Grand Lotto 6/55 and Ultra Lotto 6/58. Small Town Lottery (STL) is not included.",
   ],
   [
     "How far back does the history go?",
@@ -19,7 +19,7 @@ const FAQS: [string, string][] = [
   ["Why are there ads?", "Ads keep the app free. There is nothing to buy."],
   [
     "Can the app predict winning numbers?",
-    "No. 2D-6D Lotto PH Lottery Results is for entertainment only and does not sell tickets or place bets. It is not affiliated with PCSO. You must be 18+ to play. Please play responsibly.",
+    "No. PH Lottery Results Checker is an unofficial app for entertainment only and does not sell tickets or place bets. It is not affiliated with any lottery operator or government agency. You must be 18+ to play. Please play responsibly.",
   ],
 ];
 

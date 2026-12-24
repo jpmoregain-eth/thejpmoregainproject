@@ -7,14 +7,24 @@ const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.totomy
 const COMING_SOON = false;
 
 const SUPPORT_EMAIL = "moregainjp@gmail.com";
-const ICON = "/images/totomy-icon.png";
-const IMG = "/images/totomy";
-const APP_NAME = "4D TOTO MY Lottery Results";
+const ICON = "/images/my-lottery-icon.png";
+const IMG = "/images/my-lottery";
+// Screenshots are cropped to different heights.
+const SHOT_HEIGHTS: Record<string, number> = {
+  "4d-results.jpg": 1587,
+  "jackpot.jpg": 1140,
+  "lotto-draw.jpg": 713,
+  "3d-results.jpg": 950,
+  "4d-draw.jpg": 1060,
+  "sifu-score.jpg": 1815,
+  "caishen-chart.jpg": 1295,
+};
+const APP_NAME = "MY Lottery Results Checker";
 
 function Phone({ src, alt, large = false, className = "" }: { src: string; alt: string; large?: boolean; className?: string }) {
   return (
     <div className={`tmPhone ${large ? "tmPhoneLg" : ""} ${className}`}>
-      <Image src={`${IMG}/${src}`} alt={alt} width={1080} height={2400} sizes="(max-width: 700px) 50vw, 320px" />
+      <Image src={`${IMG}/${src}`} alt={alt} width={1080} height={SHOT_HEIGHTS[src]} sizes="(max-width: 700px) 50vw, 320px" />
     </div>
   );
 }
@@ -57,14 +67,14 @@ function GlyphTile({ glyph, bg }: { glyph: string; bg: string }) {
   );
 }
 
-const OPERATORS = [
-  ["Magnum", "4D Classic · Life 8/36"],
-  ["Sports Toto", "4D · Jackpot · Supreme · Power · Star"],
-  ["Da Ma Cai", "3D · 4D · 5D · 6D"],
+const GAMES = [
+  ["Digits", "3D · 4D · 5D · 6D"],
+  ["Lotto", "6/50 · 6/55 · 6/58 · 8/36"],
+  ["Jackpots", "4D and 3D jackpot amounts"],
 ];
 
 const RESULT_SPECS = [
-  ["Jackpots", "Toto 4D Jackpot · Da Ma Cai 1+3D Jackpot"],
+  ["Jackpots", "Amounts and winning pairs"],
   ["Draw history", "Filter by year, tap any draw for the full result"],
   ["Next draw", "Live countdown on every game"],
 ];
@@ -101,7 +111,7 @@ export default function TotoMYPage() {
           <a href="#" className="flex items-center gap-3" style={{ color: "#fff" }}>
             <Image src={ICON} alt={APP_NAME} width={40} height={40} className="block h-10 w-10 rounded-[10px] bg-[#1B1B7A]" />
             <span className="flex flex-col leading-[1.1]">
-              <span className="text-[19px] font-extrabold tracking-[-0.01em]">4D TOTO MY</span>
+              <span className="text-[19px] font-extrabold tracking-[-0.01em]">MY Lottery</span>
               <span className="text-xs font-bold text-[#FFCC00]">Lottery Results</span>
             </span>
           </a>
@@ -117,13 +127,13 @@ export default function TotoMYPage() {
 
         <div className="mx-auto grid max-w-[1200px] grid-cols-[repeat(auto-fit,minmax(min(100%,440px),1fr))] items-end gap-12 px-7 pt-12">
           <div className="pb-[88px] max-[520px]:pb-2">
-            <div className="tmMono text-[13px] uppercase tracking-[0.28em] text-[#9C9CE0]">Magnum · Sports Toto · Da Ma Cai</div>
+            <div className="tmMono text-[13px] uppercase tracking-[0.28em] text-[#9C9CE0]">Unofficial · 3D to 6D · Lotto</div>
             <h1 className="mt-[22px] text-[clamp(44px,6.4vw,80px)] font-black leading-[0.98] tracking-[-0.03em] [text-wrap:balance]">
               Malaysia Boleh! <span className="text-[#FFCC00]">Fortune</span> for all Malaysians.
             </h1>
             <div className="mt-[18px] text-2xl font-bold tracking-[0.04em] text-[#FFCC00]">财神到 · 恭喜发财</div>
             <p className="mt-[22px] max-w-[520px] text-[19px] leading-[1.55] text-[#D6D6F2] [text-wrap:pretty]">
-              Every 3D, 4D, 5D, 6D and Lotto result the moment it&apos;s drawn. Let Sifu score your slip, and get daily lucky numbers read from your birth chart by the God of
+              3D, 4D, 5D, 6D and Lotto results for Malaysia in one place. Let Sifu score your slip, and get daily lucky numbers read from your birth chart by the God of
               Fortune.
             </p>
             <div className="mt-[34px]">
@@ -146,8 +156,8 @@ export default function TotoMYPage() {
             </div>
             <div className="absolute bottom-[-40px] right-[2%] w-[56%] max-w-[320px] rotate-[3deg]">
               <Phone
-                src="magnum-4d.jpg"
-                alt="Magnum 4D Classic results"
+                src="4d-results.jpg"
+                alt="4D results"
                 large
                 className="!rounded-[38px] !shadow-[0_40px_80px_-30px_rgba(0,0,0,0.7)]"
               />
@@ -156,12 +166,12 @@ export default function TotoMYPage() {
         </div>
       </header>
 
-      {/* Operator strip */}
+      {/* Game strip */}
       <section className="mx-auto max-w-[1200px] px-7 pt-10">
         <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-3">
-          {OPERATORS.map(([name, games]) => (
+          {GAMES.map(([name, games]) => (
             <div key={name} className="rounded-[20px] border border-[#E6E4DC] bg-white px-[22px] py-5">
-              <div className="tmMono text-xs tracking-[0.2em] text-[#8A8A96]">OPERATOR</div>
+              <div className="tmMono text-xs tracking-[0.2em] text-[#8A8A96]">GAMES</div>
               <div className="mt-1.5 text-[22px] font-extrabold text-[#00005F]">{name}</div>
               <div className="mt-1 text-sm text-[#6B6B78]">{games}</div>
             </div>
@@ -184,10 +194,10 @@ export default function TotoMYPage() {
               <span className="block h-2 w-2 rounded-full bg-[#CC0000]" />
               RESULTS
             </div>
-            <h2 className="tmH2">Every draw, the moment it lands.</h2>
+            <h2 className="tmH2">Every draw, laid out clearly.</h2>
             <p className="tmBody">
               1st, 2nd and 3rd prize up top, all 23 Special and Consolation numbers underneath. Numbers that also came
-              out last draw are highlighted in yellow, and the Toto 4D and Da Ma Cai 1+3D jackpots show every winning pair.
+              out last draw are highlighted in yellow, and jackpots show every winning pair.
             </p>
             <div className="mt-7 flex max-w-[480px] flex-col">
               {RESULT_SPECS.map(([label, value], i) => (
@@ -202,24 +212,23 @@ export default function TotoMYPage() {
             </div>
           </div>
           <div className="grid w-full max-w-[560px] grid-cols-2 gap-5 justify-self-center">
-            <Phone src="toto-jackpot.jpg" alt="Toto 4D Jackpot winning pairs" />
-            <Phone src="toto-lotto.jpg" alt="Da Ma Cai 1+3D Jackpot winning pairs" className="mt-[60px]" />
+            <Phone src="jackpot.jpg" alt="4D jackpot amounts and prize groups" />
+            <Phone src="lotto-draw.jpg" alt="Lotto 8/36 draw with two bonus numbers" className="mt-[60px]" />
           </div>
         </section>
 
         {/* Every game */}
         <section className="tmRow">
           <div className="grid w-full max-w-[560px] grid-cols-2 gap-5 justify-self-center">
-            <Phone src="magnum-life.jpg" alt="Magnum Life 8/36 draw with two bonus numbers" />
-            <Phone src="damacai-3d.jpg" alt="Da Ma Cai 3D results and 3D Jackpot" className="mt-[60px]" />
+            <Phone src="4d-draw.jpg" alt="Full 4D draw from the archive" />
+            <Phone src="3d-results.jpg" alt="3D results and 3D jackpot" className="mt-[60px]" />
           </div>
           <div>
-            <Eyebrow>EVERY GAME · EVERY OPERATOR</Eyebrow>
-            <h2 className="tmH2">Magnum, Sports Toto and Da Ma Cai, one tap apart.</h2>
+            <Eyebrow>EVERY GAME</Eyebrow>
+            <h2 className="tmH2">Every game, one tap apart.</h2>
             <p className="tmBody">
-              Switch operator and game from the top of the screen. Magnum Life shows all 8 numbers plus 2 bonus with its
-              daily prize details, and Da Ma Cai 3D shows the top 3 prizes, the 3D Jackpot and a countdown to the next
-              draw.
+              Switch games from the top of the screen. Lotto 8/36 shows all 8 numbers plus 2 bonus with its daily prize
+              details, and 3D shows the top 3 prizes, the 3D jackpot and a countdown to the next draw.
             </p>
           </div>
         </section>
@@ -287,9 +296,8 @@ export default function TotoMYPage() {
                 ))}
               </div>
             </div>
-            <div className="grid w-full max-w-[560px] grid-cols-2 gap-5 justify-self-center">
-              <Phone src="caishen-chart.jpg" alt="Your chart is read" className="mt-[60px] !bg-white" />
-              <Phone src="toto-4d.jpg" alt="Toto 4D draw detail" />
+            <div className="w-full max-w-[320px] justify-self-center">
+              <Phone src="caishen-chart.jpg" alt="Your chart is read" className="!bg-white" />
             </div>
           </div>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-3">
@@ -345,7 +353,7 @@ export default function TotoMYPage() {
       {/* Footer */}
       <footer className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-5 px-7 pb-12 pt-10 text-sm text-[#6B6B78]">
         <div className="max-w-[560px] leading-[1.6]">
-          Entertainment only. Not affiliated with Magnum, Sports Toto, Da Ma Cai or any lottery operator. 18+ · Play
+          Entertainment only. Unofficial app, not affiliated with or endorsed by any lottery operator. 18+ · Play
           responsibly.
           <br />© 2026 <Link href="/">The JPMoreGain Project</Link>
         </div>

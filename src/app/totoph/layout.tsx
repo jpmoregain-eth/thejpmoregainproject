@@ -30,9 +30,9 @@ const tagalog = localFont({
   preload: false,
 });
 
-const TITLE = "2D-6D Lotto PH Lottery Results — PCSO EZ2, Swertres, 4D, 6D and Lotto results";
+const TITLE = "PH Lottery Results Checker — unofficial EZ2, Swertres, 4D, 6D and Lotto results";
 const DESCRIPTION =
-  "2D-6D Lotto PH Lottery Results: today's PCSO results for 2D EZ2, 3D Swertres, 4D, 6D and Lotto 6/42 to 6/58, five years of history, Swerte lucky numbers and Tito's bet audit. For entertainment only.";
+  "PH Lottery Results Checker: an unofficial app for today's 2D EZ2, 3D Swertres, 4D, 6D and Lotto 6/42 to 6/58 results, five years of history, Swerte lucky numbers and Tito's bet audit. For entertainment only.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     url: "https://thejpmoregainproject.com/totoph",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/images/totoph-icon.png", width: 512, height: 512, alt: "2D-6D Lotto PH Lottery Results" }],
+    images: [{ url: "/images/ph-lottery-icon.png", width: 512, height: 512, alt: "PH Lottery Results Checker" }],
   },
 };
 

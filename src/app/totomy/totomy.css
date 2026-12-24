@@ -55,11 +55,10 @@ html:has(.tmPage) {
   align-items: center;
 }
 
-/* Phone mockup: crops the Android status bar off the 1080x2400 capture and hides the gesture bar below */
+/* Phone mockup: the frame follows each cropped screenshot */
 .tmPhone {
   position: relative;
   width: 100%;
-  aspect-ratio: 1080 / 1840;
   border-radius: 32px;
   overflow: hidden;
   border: 7px solid #0e0e24;
@@ -68,9 +67,6 @@ html:has(.tmPage) {
 }
 
 .tmPhone img {
-  position: absolute;
-  left: 0;
-  top: -6.52%;
   width: 100%;
   height: auto;
   display: block;
