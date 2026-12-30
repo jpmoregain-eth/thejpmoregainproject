@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 const IOS = "https://apps.apple.com/us/app/4d-toto-sg-lottery-results/id6795951972";
+const PLAY = "https://play.google.com/store/apps/details?id=com.thejpmoregainproject.totosg";
 const IMG = "/images/sg-lottery-results-checker";
 
 const mono = "font-mono uppercase";
@@ -33,6 +34,7 @@ export default function SGLotteryPage() {
             EN / 中
           </span>
           <a href={IOS} className={`${mono} bg-white px-4 py-2.5 text-[11px] font-bold tracking-[0.16em] text-[#E8323F]`}>IOS</a>
+          <a href={PLAY} className={`${mono} bg-white px-4 py-2.5 text-[11px] font-bold tracking-[0.16em] text-[#E8323F]`}>ANDROID</a>
                   </div>
       </header>
 
@@ -51,9 +53,9 @@ export default function SGLotteryPage() {
             <a href={IOS} className={`${mono} bg-[#E8323F] px-7 py-4.5 text-[13px] font-bold tracking-[0.14em] text-white transition-colors hover:bg-[#b21c28]`}>
               DOWNLOAD FOR IPHONE
             </a>
-            <span className={`${mono} border border-[#c9c9cf] px-7 py-4 text-[13px] font-bold tracking-[0.14em] text-[#6b6b73]`}>
-              COMING SOON TO GOOGLE PLAY
-            </span>
+            <a href={PLAY} className={`${mono} border border-[#111114] px-7 py-4 text-[13px] font-bold tracking-[0.14em] text-[#111114] transition-colors hover:bg-[#111114] hover:text-white`}>
+              GET IT ON GOOGLE PLAY
+            </a>
             <span className={`${mono} text-[11px] tracking-[0.14em] text-[#8a8a92]`}>NO ACCOUNT · NO BET PLACING</span>
           </div>
         </div>
@@ -171,16 +173,16 @@ export default function SGLotteryPage() {
               Check the board.
             </h2>
             <p className="max-w-[44ch] text-[17px] leading-relaxed text-white/85">
-              Free, no account, and it never asks you to place a bet.
+              Free on iPhone and Android, no account, and it never asks you to place a bet.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
             <a href={IOS} className={`${mono} bg-white px-8 py-5 text-[13px] font-bold tracking-[0.14em] text-[#E8323F] transition-colors hover:bg-[#111114] hover:text-white`}>
               APP STORE
             </a>
-            <span className={`${mono} border border-white/60 px-8 py-[19px] text-[13px] font-bold tracking-[0.14em] text-white/85`}>
-              GOOGLE PLAY · COMING SOON
-            </span>
+            <a href={PLAY} className={`${mono} border border-white px-8 py-[19px] text-[13px] font-bold tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-[#E8323F]`}>
+              GOOGLE PLAY
+            </a>
           </div>
         </div>
       </section>
