@@ -1,27 +1,37 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { ToggleProvider } from "./_components/ToggleContext";
 import { PowerScaleTopBar } from "./_components/PowerScaleTopBar";
 import { PowerScaleSidebar } from "./_components/PowerScaleSidebar";
 import "./_components/ps-styles.css";
 
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+// Fonts are stored in src/fonts: fetching them from Google Fonts at build time fails on Vercel.
+const ibmPlexMono = localFont({
   variable: "--ps-font-display",
+  src: [
+    { path: "../../fonts/ibm-plex-mono-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../../fonts/ibm-plex-mono-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "../../fonts/ibm-plex-mono-latin-600-normal.woff2", weight: "600", style: "normal" },
+  ],
+  display: "swap",
 });
 
-const ibmPlexSans = IBM_Plex_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+const ibmPlexSans = localFont({
   variable: "--ps-font-body",
+  src: [
+    { path: "../../fonts/ibm-plex-sans-latin-wght-normal.woff2", weight: "400 600", style: "normal" },
+    { path: "../../fonts/ibm-plex-sans-latin-wght-italic.woff2", weight: "400 600", style: "italic" },
+  ],
+  display: "swap",
 });
 
-const ibmPlexMonoCode = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const ibmPlexMonoCode = localFont({
   variable: "--ps-font-mono",
+  src: [
+    { path: "../../fonts/ibm-plex-mono-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../../fonts/ibm-plex-mono-latin-500-normal.woff2", weight: "500", style: "normal" },
+  ],
+  display: "swap",
 });
 
 export const metadata: Metadata = {

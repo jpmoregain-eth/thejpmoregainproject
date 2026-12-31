@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import localFont from "next/font/local";
 
-const cormorantGaramond = Cormorant_Garamond({
+// Fonts are stored in src/fonts: fetching them from Google Fonts at build time fails on Vercel.
+const cormorantGaramond = localFont({
   variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  style: ["normal", "italic"],
+  src: [
+    { path: "../../fonts/cormorant-garamond-latin-wght-normal.woff2", weight: "300 500", style: "normal" },
+    { path: "../../fonts/cormorant-garamond-latin-wght-italic.woff2", weight: "300 500", style: "italic" },
+  ],
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const jost = Jost({
+const jost = localFont({
   variable: "--font-jost",
-  subsets: ["latin"],
-  weight: ["200", "300", "400", "500"],
+  src: [
+    { path: "../../fonts/jost-latin-wght-normal.woff2", weight: "200 500", style: "normal" },
+  ],
   display: "swap",
 });
 

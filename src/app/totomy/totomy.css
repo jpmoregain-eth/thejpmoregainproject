@@ -6,7 +6,7 @@ html:has(.tmPage) {
   min-height: 100vh;
   background: #f5f4ef;
   color: #14142b;
-  font-family: var(--font-totomy-archivo), var(--font-totomy-noto-sc), system-ui, sans-serif;
+  font-family: var(--font-totomy-archivo), "Noto Sans SC Variable", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 

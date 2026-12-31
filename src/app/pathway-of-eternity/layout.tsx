@@ -1,24 +1,30 @@
 import type { Metadata } from "next";
-import { Cinzel, Cinzel_Decorative, VT323 } from "next/font/google";
+import localFont from "next/font/local";
 
-const cinzel = Cinzel({
+// Fonts are stored in src/fonts: fetching them from Google Fonts at build time fails on Vercel.
+const cinzel = localFont({
   variable: "--font-poe-cinzel",
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
+  src: [
+    { path: "../../fonts/cinzel-latin-wght-normal.woff2", weight: "400 700", style: "normal" },
+  ],
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const cinzelDecorative = Cinzel_Decorative({
+const cinzelDecorative = localFont({
   variable: "--font-poe-deco",
-  subsets: ["latin"],
-  weight: ["700"],
+  src: [
+    { path: "../../fonts/cinzel-decorative-latin-700-normal.woff2", weight: "700", style: "normal" },
+  ],
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const vt323 = VT323({
+const vt323 = localFont({
   variable: "--font-poe-pixel",
-  subsets: ["latin"],
-  weight: ["400"],
+  src: [
+    { path: "../../fonts/vt323-latin-400-normal.woff2", weight: "400", style: "normal" },
+  ],
   display: "swap",
 });
 

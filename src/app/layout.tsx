@@ -1,32 +1,39 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono, Archivo, Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import ConditionalShell from "@/components/ConditionalShell";
 
-const inter = Inter({
+// Fonts are stored in src/fonts: fetching them from Google Fonts at build time fails on Vercel.
+const inter = localFont({
   variable: "--font-inter",
-  subsets: ["latin"],
+  src: [
+    { path: "../fonts/inter-latin-wght-normal.woff2", weight: "100 900", style: "normal" },
+  ],
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const jetbrainsMono = localFont({
   variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
+  src: [
+    { path: "../fonts/jetbrains-mono-latin-wght-normal.woff2", weight: "100 800", style: "normal" },
+  ],
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const spaceGrotesk = localFont({
   variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  src: [
+    { path: "../fonts/space-grotesk-latin-wght-normal.woff2", weight: "400 700", style: "normal" },
+  ],
   display: "swap",
 });
 
-const archivo = Archivo({
+const archivo = localFont({
   variable: "--font-archivo",
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+  src: [
+    { path: "../fonts/archivo-latin-wght-normal.woff2", weight: "500 800", style: "normal" },
+  ],
   display: "swap",
 });
 

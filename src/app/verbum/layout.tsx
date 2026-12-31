@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
-import { EB_Garamond, Work_Sans } from "next/font/google";
+import localFont from "next/font/local";
 
-const ebGaramond = EB_Garamond({
+// Fonts are stored in src/fonts: fetching them from Google Fonts at build time fails on Vercel.
+const ebGaramond = localFont({
   variable: "--font-eb-garamond",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  style: ["normal", "italic"],
+  src: [
+    { path: "../../fonts/eb-garamond-latin-wght-normal.woff2", weight: "400 500", style: "normal" },
+    { path: "../../fonts/eb-garamond-latin-wght-italic.woff2", weight: "400 500", style: "italic" },
+  ],
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const workSans = Work_Sans({
+const workSans = localFont({
   variable: "--font-work-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  src: [
+    { path: "../../fonts/work-sans-latin-wght-normal.woff2", weight: "300 500", style: "normal" },
+  ],
   display: "swap",
 });
 

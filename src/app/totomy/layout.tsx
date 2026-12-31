@@ -1,19 +1,15 @@
 import type { Metadata } from "next";
-import { Archivo, Noto_Sans_SC } from "next/font/google";
+import localFont from "next/font/local";
+import "@fontsource-variable/noto-sans-sc";
 import "./totomy.css";
 
-const archivo = Archivo({
+// Fonts are stored in src/fonts: fetching them from Google Fonts at build time fails on Vercel.
+const archivo = localFont({
   variable: "--font-totomy-archivo",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  src: [
+    { path: "../../fonts/archivo-latin-wght-normal.woff2", weight: "400 900", style: "normal" },
+  ],
   display: "swap",
-});
-
-const notoSansSC = Noto_Sans_SC({
-  variable: "--font-totomy-noto-sc",
-  weight: ["500", "700", "900"],
-  display: "swap",
-  preload: false,
 });
 
 const TITLE = "MY Lottery Results Checker — unofficial 3D to 6D and Lotto results for Malaysia";
@@ -36,5 +32,5 @@ export const metadata: Metadata = {
 };
 
 export default function TotoMYLayout({ children }: { children: React.ReactNode }) {
-  return <div className={`${archivo.variable} ${notoSansSC.variable}`}>{children}</div>;
+  return <div className={archivo.variable}>{children}</div>;
 }
