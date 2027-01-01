@@ -30,7 +30,7 @@ const vt323 = localFont({
 
 const TITLE = "Pathway of Eternity: Idle RPG — The JPMoreGain Project";
 const DESCRIPTION =
-  "An idle dungeon RPG in pixel art. Tap to strike, loot epic gear, craft your perfect build and see how deep you can go. Free on Google Play.";
+  "An idle dungeon RPG in pixel art. Tap to strike, loot epic gear, craft your perfect build and see how deep you can go. Free on the App Store and Google Play.";
 
 export const metadata: Metadata = {
   title: TITLE,

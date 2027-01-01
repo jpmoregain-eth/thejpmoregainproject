@@ -88,6 +88,9 @@
   flex-wrap: wrap;
   gap: 14px;
 }
+.poe-ctas-center {
+  justify-content: center;
+}
 .poe-meta {
   margin-top: 18px;
   font-family: var(--font-poe-pixel), monospace;
@@ -130,12 +133,6 @@
 .poe a.poe-btn-play:hover {
   transform: translateY(-2px);
   box-shadow: 0 0 24px rgba(242, 193, 78, 0.35);
-}
-.poe-btn-soon {
-  background: rgba(0, 0, 0, 0.55);
-  color: #9a917f;
-  border: 1px dashed #5a5246;
-  cursor: default;
 }
 .poe a.poe-btn-gold {
   background: linear-gradient(#f2c14e, #b8862a);
@@ -212,7 +209,7 @@
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
 }
 
-/* Emberhold band */
+/* Dorcha East band */
 .poe-band {
   position: relative;
   background-size: cover;
