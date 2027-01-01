@@ -64,7 +64,7 @@ export const projects: Project[] = [
     category: "Mobile Apps",
     description:
       "Idle dungeon RPG in pixel art. Tap to strike, loot epic gear, craft your build and push deeper with every journey.",
-    tags: ["Game", "Idle RPG", "Android"],
+    tags: ["Game", "Idle RPG", "iOS", "Android"],
     url: "/pathway-of-eternity",
   },
   {
