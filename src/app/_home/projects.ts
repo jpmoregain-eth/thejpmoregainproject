@@ -79,7 +79,7 @@ export const projects: Project[] = [
     name: "Ayah",
     category: "Mobile Apps",
     description:
-      "Daily Quran verse app with audio recitation, shareable quote cards and wallpapers.",
+      "Daily Quran verse in Arabic with English, Malay or Indonesian translation, footnotes and easy sharing.",
     tags: ["Flutter", "Android"],
     url: "/ayah",
   },
