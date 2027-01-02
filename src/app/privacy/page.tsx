@@ -16,7 +16,7 @@ export default function PrivacyPage() {
       label="Legal"
       title="Privacy Policy"
       lede="What we collect across our website, web tools and mobile apps, why we collect it, and the choices you have."
-      meta="Last updated: December 25, 2026"
+      meta="Last updated: January 2, 2027"
     >
       <DocSection num={1} title="Introduction">
         <p>
@@ -164,7 +164,7 @@ export default function PrivacyPage() {
             <strong>Website:</strong> the Site shows in-text ads from Infolinks.
           </li>
           <li>
-            <strong>Mobile apps:</strong> free apps such as SG Lottery Results Checker, MY Lottery Results Checker, PH Lottery Results Checker, Verbum,
+            <strong>Mobile apps:</strong> free apps such as SG Lottery Results Checker, MY Lottery Results Checker, PH Lottery Results Checker, Verbum, Ayah,
             Fork This Dragon, Pathway of Eternity and RingCracker (from level 25) show ads served by third-party ad networks such as Google AdMob. In RingCracker, where the law requires it, you are asked for your consent when the app starts and can change your choice under Settings → Ad Privacy Options.
             Jing does not show ads.
           </li>
