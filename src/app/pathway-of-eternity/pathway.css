@@ -235,6 +235,50 @@
   text-shadow: 0 2px 4px #000;
 }
 
+/* Lunar New Year */
+.poe-lunar {
+  padding: 72px 0;
+  border-top: 1px solid rgba(214, 58, 40, 0.5);
+  border-bottom: 1px solid rgba(214, 58, 40, 0.5);
+}
+.poe-lunar .poe-band-shade {
+  background: linear-gradient(180deg, rgba(30, 4, 4, 0.72), rgba(20, 4, 4, 0.86));
+}
+.poe-lunar .poe-h2 {
+  margin-bottom: 14px;
+}
+.poe-lunar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+.poe-lunar-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: rgba(20, 6, 5, 0.78);
+  border: 1px solid rgba(242, 193, 78, 0.35);
+  border-radius: 14px;
+  padding: 18px 16px;
+  font-family: var(--font-poe-pixel), monospace;
+  font-size: 20px;
+  line-height: 1.25;
+}
+.poe-lunar-list img {
+  image-rendering: pixelated;
+}
+@media (max-width: 640px) {
+  .poe-lunar-list li {
+    flex-direction: row;
+    text-align: left;
+    padding: 12px 14px;
+  }
+}
+
 /* FAQ & support */
 .poe-faq details {
   background: var(--poe-panel);

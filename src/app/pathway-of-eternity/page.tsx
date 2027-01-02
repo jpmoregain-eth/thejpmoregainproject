@@ -10,7 +10,7 @@ const FEATURES = [
   {
     icon: "sword.png",
     title: "Tap. Strike. Descend.",
-    text: "Tap to strike while your gear fights on its own. Face 300 monsters across 20 dungeon regions, each with its own factions, curses and mighty Guardians.",
+    text: "Tap to strike while your gear fights on its own. Face more than 300 monsters across 20 dungeon regions, each with its own factions, curses and mighty Guardians.",
   },
   {
     icon: "uber.png",
@@ -18,9 +18,14 @@ const FEATURES = [
     text: "Every 100 stages a gate boss bars the road, with three waves and a signature move. Beat it for a Legendary, a lasting gift and a trophy.",
   },
   {
+    icon: "rival.png",
+    title: "Duel your rival",
+    text: "Garrick Vale wants the same road you do. He may block your way once per journey. Beat him in 30 seconds and take his purse.",
+  },
+  {
     icon: "ui_bag.png",
     title: "Hunt Legendary loot",
-    text: "Six gear slots, up to six bonus stats per item and ten tiers each. Legendary items carry powers that change how you play.",
+    text: "Six gear slots, up to six bonus stats per item and ten tiers each. 24 Legendary items to find on the road, each with a power that changes how you play.",
   },
   {
     icon: "ui_forge.png",
@@ -49,13 +54,8 @@ const FEATURES = [
   },
   {
     icon: "wisp_gold.png",
-    title: "Catch Ember Wisps",
-    text: "Tap drifting wisps for bursts of damage, gold, speed and luck, or risk a dark wisp for a bigger reward.",
-  },
-  {
-    icon: "portal.png",
-    title: "Meet the road",
-    text: "Rare portals to dream realms, treasure chests, Mimics, ambushes, a travelling peddler and a fortune teller.",
+    title: "Surprises on the road",
+    text: "Catch Ember Wisps for bursts of damage, gold and luck. Step through rare portals, open treasure chests and watch out for Mimics and ambushes.",
   },
   {
     icon: "ui_setout.png",
@@ -69,15 +69,28 @@ const FEATURES = [
   },
 ];
 
+// Lunar New Year shows until the event ends in the game (20 February 2027, the
+// player's own date). The page is rebuilt once a day, so it goes away by itself.
+export const revalidate = 86400;
+const LUNAR_ENDS = Date.UTC(2027, 1, 21, 12);
+
+const LUNAR = [
+  { icon: "lunar_token.png", text: "Find a Moon Token past stage 100, up to one a day." },
+  { icon: "lunar_gate.png", text: "Open the Moon Gate in town, clear the Lantern Festival and meet the Golden Ram." },
+  { icon: "lunar_lantern.png", text: "Your first clear brings a new Legendary, a title and a trophy." },
+  { icon: "lunar_envelope.png", text: "From 6 February, a red envelope for every player, whatever your stage." },
+];
+
 const SHOTS = [
   "Tap to strike in an endless dungeon",
   "Legendary loot with powers that change how you play",
   "Face an Uber boss every 100 stages",
+  "Duel your rival, Garrick Vale",
   "Rescue the 20 heroes of Dorcha East",
   "Return to the town of Dorcha East",
   "Craft and reinforce your gear",
-  "Progress while you're away",
   "39 permanent blessings",
+  "Progress while you're away",
 ];
 
 const FAQ = [
@@ -138,6 +151,7 @@ function AppStoreButton() {
 }
 
 export default function PathwayOfEternityPage() {
+  const lunar = new Date().getTime() < LUNAR_ENDS;
   return (
     <div className="poe">
       {/* Hero */}
@@ -161,6 +175,25 @@ export default function PathwayOfEternityPage() {
         </div>
       </section>
 
+      {/* Lunar New Year (until LUNAR_ENDS) */}
+      {lunar && (
+        <section className="poe-band poe-lunar" style={{ backgroundImage: `url(${IMG}/lunar-new-year.jpg)` }}>
+          <div className="poe-band-shade" />
+          <div className="poe-wrap poe-band-inner">
+            <h2 className="poe-h2">Lunar New Year</h2>
+            <p>6 January to 20 February 2027. Dorcha East is dressed in red and gold.</p>
+            <ul className="poe-lunar-list">
+              {LUNAR.map((l) => (
+                <li key={l.icon}>
+                  <img src={`${IMG}/icons/${l.icon}`} alt="" width={56} height={56} />
+                  <span>{l.text}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* Features */}
       <section className="poe-section">
         <div className="poe-wrap">
@@ -183,6 +216,9 @@ export default function PathwayOfEternityPage() {
           <h2 className="poe-h2">Screenshots</h2>
         </div>
         <div className="poe-shots" tabIndex={0} aria-label="Screenshots, scroll sideways">
+          {lunar && (
+            <img src={`${IMG}/shot-lunar.jpg`} alt="Lunar New Year: the Lantern Festival" width={270} height={480} loading="lazy" />
+          )}
           {SHOTS.map((alt, i) => (
             <img key={alt} src={`${IMG}/shot-${i + 1}.jpg`} alt={alt} width={270} height={480} loading="lazy" />
           ))}
